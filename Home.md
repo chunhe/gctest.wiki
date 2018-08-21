@@ -1,3 +1,5 @@
 Welcome to the gctest wiki!
 
-初始化页面，
+See the menu at the right side.
+
+contract me email to 408688425@qq.com
