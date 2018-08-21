@@ -9,16 +9,19 @@
 1、解压软件包:
 2、conf目录下重命名 zoo_sample.cfg
 
-`tickTime=2000
-dataDir= /bankapp/appsystems/bloan-zookeeper/zookeeper-3.4.10/data
+``
+
+**__`
+tickTime=2000 
+dataDir= /bankapp/appsystems/bloan-zookeeper/zookeeper-3.4.10/data 
 dataLogDir=/var/lib/log
-clientPort=2181
-initLimit=5
-syncLimit=2
- 
-autopurge.snapRetainCount=40
-autopurge.purgeInterval=48
- 
-server.1=serverIP:2888:3888
-server.2=serverIP:2888:3888
-server.3=serverIP:2888:3888`
+clientPort=2181 
+initLimit=5 
+syncLimit=2 
+autopurge.snapRetainCount=40 autopurge.purgeInterval=48 server.1=serverIP:2888:3888 server.2=serverIP:2888:3888 server.3=serverIP:2888:3888`__**
+<ol>
+<li>Bird</li>
+<li>McHale</li>
+<li>Parish</li>
+</ol>
+
